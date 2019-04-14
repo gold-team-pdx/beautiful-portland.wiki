@@ -1,4 +1,3 @@
-# Installation
 ## Pre-reqs
 - [x] nodejs, latest
 - [x] yarn, latest
