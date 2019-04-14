@@ -1,4 +1,4 @@
-## Pre-reqs
+## Prerequisites
 - [x] nodejs, latest
 - [x] yarn, latest
 - [x] docker.io and docker-compose, latest
