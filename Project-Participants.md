@@ -1,4 +1,3 @@
-## Project Participants
 Team Lead:
 * William Schmid
 
