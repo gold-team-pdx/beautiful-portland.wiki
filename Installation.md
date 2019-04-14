@@ -1,9 +1,8 @@
 ## Prerequisites
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" height="48">
-
+&nbsp;
 <img src="https://yarnpkg.com/assets/og_image.png" height="45">
-
+&nbsp;
 <img src="https://cdn-images-1.medium.com/max/1200/1*Yo7ixCaV3BGK-vrNKdPwAg.png" height="55">
 
 - [x] Node.js, latest
