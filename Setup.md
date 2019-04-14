@@ -1,5 +1,10 @@
-## Installation
+# Installation
+## Pre-reqs
+- [x] nodejs, latest
+- [x] yarn, latest
+- [x] docker.io and docker-compose, latest
 
+## Linux User
 ### Pull repo
 ```shell
 $ git clone https://github.com/gold-team-pdx/beautiful-portland.git
@@ -47,7 +52,28 @@ will trigger the script in packages/api/scripts/ to start it, and pull s3-minio 
 ```shell
 $ yarn build
 ``` 
+
 ### Run
 ```shell
+$ yarn start
+```
+***
+
+## Windows User
+### Pre-reqs Installation 
+- [x] Download repo
+https://github.com/gold-team-pdx/beautiful-portland/archive/master.zip
+- [x] Install Node
+https://nodejs.org/dist/v10.15.3/node-v10.15.3-x64.msi
+- [x] Install Yarn
+https://yarnpkg.com/latest.msi
+- [x] Install Docker Desktop
+https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
+
+### Run
+Open bash commander in beautiful-portland folder that you download earlier.
+```shell
+$ yarn bootstrap
+$ yarn build
 $ yarn start
 ```
